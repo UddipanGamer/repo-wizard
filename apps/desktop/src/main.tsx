@@ -10,11 +10,11 @@ loader.init().then((monaco) => {
     inherit: true,
     rules: [],
     colors: {
-      'editor.background': '#171717', // Neutral dark
-      'editor.foreground': '#d4d4d4', // Neutral text
+      'editor.background': '#0a0a0a', // Matches --background
+      'editor.foreground': '#fafafa', // Matches --foreground
       'editor.lineHighlightBackground': '#262626', // Neutral highlight
-      'editorGutter.background': '#171717',
-      'editorCursor.foreground': '#facc15', // theme.colors.yellow[400]
+      'editorGutter.background': '#0a0a0a',
+      'editorCursor.foreground': '#fafafa', // Matches --foreground
       'diffEditor.insertedTextBackground': '#05966933', // theme.colors.green[600] with 20% opacity
       'diffEditor.removedTextBackground': '#e11d4833', // theme.colors.red[600] with 20% opacity
     },
